@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Peça seu lanche na Lanches do Léo! Contato via WhatsApp ou telefone para tele-entrega em Gravataí.">
+    <meta name="keywords" content="contato, telefone, whatsapp, pedido, tele-entrega, Lanches do Léo">
+    
+    <title>Lanches do Léo - Contato e Pedidos</title>
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Lilita+One&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="Logo Lanches do Léo" class="logo-img">
+                <span>Lanches do Léo</span>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Principal</a></li>
+                    <li><a href="sobre.html">Sobre Nós</a></li>
+                    <li><a href="cardapio.html">Cardápio</a></li>
+                    <li><a href="contato.html" class="active">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="contact-section container">
+            <h2>Peça Agora!</h2>
+            <p class="subtitle">É fácil e rápido. Escolha seu lanche no nosso <a href="cardapio.html">cardápio</a> e chame a gente!</p>
+            
+            <div class="info-grid">
+                <div class="info-box">
+                    <h3>Horário de Atendimento</h3>
+                    <p>Terça a Domingo</p>
+                    <p><strong>18:00h às 23:00h</strong></p>
+                </div>
+                <div class="info-box">
+                    <h3>Área de Entrega</h3>
+                    <p>Atendemos todos os bairros de</p>
+                    <p><strong>Gravataí, RS</strong></p>
+                </div>
+            </div>
+
+            <div class="contact-options">
+                <a href="https://wa.me/555192568618?text=Olá!%20Gostaria%20de%20fazer%20um%20pedido." class="whatsapp-button" target="_blank">
+                    Chamar no WhatsApp
+                </a>
+                <p class="phone-number">Ou ligue para nós: <strong>(51) 9256-8618</strong></p>
+            </div>
+
+            <div class="contact-form-container">
+                <h3>Ou mande uma mensagem</h3>
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Seu Nome:</label>
+                        <input type="text" id="name" class="form-control" required>
+                        <small class="error-message"></small>
+                    </div>
+                    <div class="form-group">    
+                        <label for="message">Sua Mensagem:</label>
+                        <textarea id="message" class="form-control" rows="4" required></textarea>
+                        <small class="error-message"></small>
+                    </div>
+                    <button type="submit" class="btn-submit">Enviar Mensagem</button>
+                </form>
+                <div id="toast-notification">
+                    Mensagem enviada com sucesso! &#10004;
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Lanches do Léo. Todos os direitos reservados.</p>
+            <p>Telefone: (51) 9256-8618 | Gravataí, RS</p>
+        </div>
+        <a href="#" class="back-to-top">▲</a>
+
+    </footer>
+    
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
